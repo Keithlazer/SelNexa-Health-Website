@@ -7,23 +7,23 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- /sx:csp -->
-    <title>Impact Evidence: Where the Platform Stands | SelNexa Health</title>
-    <meta name="description" content="What the SelNexa Health Platform has built and tested so far, what the 2024 validation work confirmed, and how the first pilot will be measured.">
+    <title>SelNexa Health Impact: Offline first health software built in Zimbabwe</title>
+    <meta name="description" content="SelNexa Health (Private) Limited builds offline first software that keeps health institutions running when the power and the network fail. See what is built, how it is secured, and how the first pilot will be measured.">
     <link rel="canonical" href="https://www.selnexahealth.com/case-studies.html">
     <!-- sx:social -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="SelNexa Health">
     <meta property="og:locale" content="en_GB">
-    <meta property="og:title" content="Impact Evidence: Where the Platform Stands | SelNexa Health">
-    <meta property="og:description" content="What the SelNexa Health Platform has built and tested so far, what the 2024 validation work confirmed, and how the first pilot will be measured.">
+    <meta property="og:title" content="SelNexa Health Impact: Offline first health software built in Zimbabwe">
+    <meta property="og:description" content="SelNexa Health (Private) Limited builds offline first software that keeps health institutions running when the power and the network fail. See what is built, how it is secured, and how the first pilot will be measured.">
     <meta property="og:url" content="https://www.selnexahealth.com/case-studies.html">
     <meta property="og:image" content="https://www.selnexahealth.com/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="SelNexa Health: health service management that keeps working when the network doesn't.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Impact Evidence: Where the Platform Stands | SelNexa Health">
-    <meta name="twitter:description" content="What the SelNexa Health Platform has built and tested so far, what the 2024 validation work confirmed, and how the first pilot will be measured.">
+    <meta name="twitter:title" content="SelNexa Health Impact: Offline first health software built in Zimbabwe">
+    <meta name="twitter:description" content="SelNexa Health (Private) Limited builds offline first software that keeps health institutions running when the power and the network fail. See what is built, how it is secured, and how the first pilot will be measured.">
     <meta name="twitter:image" content="https://www.selnexahealth.com/og-image.png">
     <!-- /sx:social -->
     <!-- sx:styles /styles/main.css /styles/grid-typography-system.css /styles/site-uniform.css -->
@@ -46,7 +46,7 @@
       "url": "https://www.selnexahealth.com/",
       "logo": "https://www.selnexahealth.com/assets/selnexa-logo-452.png",
       "description": "Builds digital health tools and services for health systems, from Harare, Zimbabwe. Its flagship is the SelNexa Health Platform for health service management.",
-      "foundingDate": "2024",
+      "foundingDate": "2026-07-17",
       "founder": { "@type": "Person", "name": "Keith Tafangombe", "jobTitle": "Founder and CEO" },
       "address": { "@type": "PostalAddress", "streetAddress": "2157 Clifton Close, Gulliver Road, New Marlborough", "addressLocality": "Harare", "addressCountry": "ZW" },
       "email": "contact@selnexahealth.com",
@@ -95,74 +95,146 @@
     <main id="main-content">
         <section class="page-hero">
             <div class="container">
-                <p class="page-overline section-label hero-animate">IMPACT EVIDENCE</p>
-                <h1 class="page-title hero-animate">Where the Platform stands today</h1>
-                <p class="page-subtitle hero-animate">Real case studies take real pilots. Here's what's actually been built, tested, and proven, and exactly what happens next.</p>
+                <p class="page-overline section-label hero-animate">IMPACT</p>
+                <h1 class="page-title hero-animate">What we have built, and how we will prove it works</h1>
+                <p class="page-subtitle hero-animate">SelNexa Health (Private) Limited is a Harare software company building health software that keeps running when the power and the network don't. The SelNexa Health Platform is built and tested. Its first pilot is in preparation, and every result we publish will come from that pilot, checked by an independent reviewer.</p>
                 <nav class="tab-links" aria-label="Impact page navigation">
-                    <a href="#validated">What's Validated</a>
-                    <a href="#next-pilot">Next: First Measured Pilot</a>
-                    <a href="#comparison">How We Compare</a>
+                    <a href="#built">Built and tested</a>
+                    <a href="#security">Security</a>
+                    <a href="#company">Who we are</a>
+                    <a href="#next-pilot">The first pilot</a>
+                    <a href="#questions">Questions</a>
                 </nav>
-                <p class="hero-animate">A note on this page: everything below reflects work that has actually happened. No pilot results appear here until a pilot has run and been independently reviewed.</p>
             </div>
         </section>
 
-        <section class="quick-metrics reveal ds-section--cream" id="validated" aria-label="Outcome snapshot">
+        <section class="quick-metrics reveal ds-section--cream" id="built" aria-labelledby="built-title">
             <div class="container">
                 <div class="section-header">
-                    <h2>What's validated</h2>
-                    <p>Offline first architecture, built and working. The Platform runs as a progressive web app with a local write queue. Care teams can register patients, update records, and manage procurement during an outage, with automatic sync once connectivity returns. Both a secure hosted deployment and a fully offline LAN deployment mode are built and functioning.</p>
-                    <p>Security and audit baseline in place. Role-based access control and full audit logging are implemented and documented, ahead of formal penetration testing.</p>
-                    <p>Engineering targets for the first pilot. Each row is a target, not a result.</p>
+                    <h2 id="built-title">The Platform is built</h2>
+                    <p>Three modules are complete and have run through controlled offline first testing.</p>
                 </div>
-                <div class="spec-table-wrap" tabindex="0" role="region" aria-label="What's Validated, table">
+                <div class="spec-table-wrap" tabindex="0" role="region" aria-label="Platform modules, table">
                     <table class="spec-table">
-                        <caption class="sr-only">Engineering targets for the first pilot</caption>
+                        <caption class="sr-only">SelNexa Health Platform modules and their status</caption>
                         <tbody>
-                            <tr><th scope="row">Offline continuity</th><td><span class="spec-tag">Target</span>At least <!-- fact:sync_target -->95%<!-- /fact --> of changes queued offline sync successfully once the connection returns</td></tr>
-                            <tr><th scope="row">Breach notification</th><td><span class="spec-tag">Target</span>Ready to notify the Data Protection Authority within 24 hours of becoming aware of a breach, as SI 155 of 2024 requires</td></tr>
-                            <tr><th scope="row">Interoperability</th><td><span class="spec-tag">Target</span>FHIR R4 alignment for the core patient record</td></tr>
-                            <tr><th scope="row">Minimum network</th><td><span class="spec-tag">Target</span>Usable on a 2G connection</td></tr>
+                            <tr><th scope="row">Administration</th><td><span class="spec-tag">Built</span>Registration, scheduling, claims and reporting, with offline intake, queue flow and dashboards for administrators</td></tr>
+                            <tr><th scope="row">Health records</th><td><span class="spec-tag">Built</span>Offline capable electronic health records with consent aware access and tamper evident audit trails</td></tr>
+                            <tr><th scope="row">Predictive procurement</th><td><span class="spec-tag">Built</span>Reorder thresholds and stock risk alerts based on demand, seasonality and facility history</td></tr>
+                            <tr><th scope="row">Telemedicine</th><td><span class="spec-tag">Beta</span>Remote consultation</td></tr>
                         </tbody>
                     </table>
                 </div>
-                <p class="spec-note">None of these figures has been measured in the field yet. The first pilot will report against them.</p>
+                <p class="spec-note">In testing, care teams registered patients, updated records and managed stock with the network switched off. Changes were held in a local write queue and synced when the connection came back.</p>
             </div>
         </section>
 
-        <!-- sx:trace-divider -->
-        <div class="trace-divider" aria-hidden="true"><svg class="trace" viewBox="0 0 600 14" preserveAspectRatio="none" focusable="false"><line class="live" x1="0" y1="7" x2="210" y2="7"/><line class="lost" x1="220" y1="7" x2="380" y2="7"/><line class="dot" x1="215" y1="7" x2="215" y2="7"/><line class="live" x1="390" y1="7" x2="600" y2="7"/></svg></div>
-        <!-- /sx:trace-divider -->
-        <section class="section-spacer animate-on-scroll ds-section--white" id="next-pilot">
+        <section class="section-spacer animate-on-scroll ds-section--white" id="deployment">
             <div class="container">
                 <article class="page-card">
-                    <h2>Next: our first measured pilot</h2>
-                    <p>First pilot in preparation. We will name the site once approvals are in place.</p>
-                    <p>This is where our first independently measured results will come from. Before it starts, this funding round is completing the groundwork: a formal DPIA, Data Protection Officer appointment, DHIS2 and FHIR interoperability mapping with the Ministry of Health, and independent security testing.</p>
-                    <p>We're also in early conversations with facilities in Kenya, Nigeria, and South Africa. None of these are active deployments yet.</p>
+                    <h2>Two ways to run it</h2>
+                    <ul>
+                        <li><strong>Hosted:</strong> over HTTPS, with patient data kept in Zimbabwe.</li>
+                        <li><strong>Local network kit:</strong> installed inside the health institution, running with no internet line at all.</li>
+                    </ul>
+                    <p>Minimum device: Android 8.0 or later, or a modern browser (Chrome 90 or later).</p>
+                    <p>The Platform is designed to sit alongside national systems and exchange data with them through FHIR R4 (DHIS2, Impilo, ePMS, OpenMRS). It is meant to feed those systems, not replace them.</p>
                 </article>
             </div>
         </section>
 
-        <section class="section-spacer animate-on-scroll ds-section--cream" id="comparison">
+        <section class="section-spacer animate-on-scroll ds-section--cream" id="security">
             <div class="container">
                 <article class="page-card">
-                    <h2>How we compare</h2>
-                    <p>An independent feasibility assessment measured the Platform against Zimbabwe's national systems and global open-source alternatives: DHIS2, ePMS, Impilo, OpenMRS, and Bahmni. The conclusion: the Platform is built to feed data into these systems as a facility-level continuity layer, not duplicate or compete with them.</p>
+                    <h2>Security controls in place today</h2>
+                    <p>Built and tested by the SelNexa team:</p>
+                    <ul>
+                        <li>TLS on every external connection</li>
+                        <li>AES-256 for stored records and backups</li>
+                        <li>Role based access with least privilege defaults</li>
+                        <li>Tamper evident audit trails</li>
+                        <li>Consent aware record sharing</li>
+                        <li>A breach workflow: POTRAZ notified within 24 hours, affected people within 72 hours where risk is high</li>
+                    </ul>
+                    <p>In progress: data controller licence and DPO appointment under SI 155 of 2024, a data protection impact assessment for the first pilot, and ISO/IEC 27001 and SOC 2 control mapping.</p>
+                    <p>Planned before the first pilot: independent penetration testing.</p>
+                    <p>None of these controls has been independently audited yet, and SelNexa holds no security certification today. We say so plainly because health institutions should know exactly what they are getting.</p>
                 </article>
             </div>
         </section>
 
-        <section class="section-spacer animate-on-scroll ds-section--white" id="updates">
+        <section class="section-spacer animate-on-scroll ds-section--white" id="company">
             <div class="container">
                 <article class="page-card">
-                    <h2>What we'll measure, and who verifies it</h2>
-                    <p>When the pilot goes live, we'll track the same indicators as our engineering targets above: offline continuity, sync reliability, and reporting timeliness, against a baseline set before deployment. Results get published here once they clear independent review. That applies whether they're good news or not.</p>
+                    <h2>Who we are</h2>
+                    <p>SelNexa Health (Private) Limited was incorporated in Zimbabwe on 17 July 2026 (company number 127766A0272026). Work on SelNexa began in Harare in early 2024, full Platform development started late that year, and 2025 went into building and internal testing.</p>
+                    <p>The company is youth led. Keith Tafangombe, founder and CEO, studied Health Services Management and Administration at Africa University and worked in administration at the Manicaland PMD and Victoria Chitepo Hospital. In 2026 he won Hack for Humanity Harare and was recognised in the African Youth in Digital Health Awards by Digital Health Africa.</p>
+                    <p>Leadership: Keith Tafangombe (CEO), Guide Chitewe (CTO), Simbarashe Hunzvi (COO), Alton Matemera (CFO), Dr Farisai Mawere (CMO) and Natalie Masvikeni (Lead Developer). <a href="/about.html">Meet the team</a>.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-spacer animate-on-scroll ds-section--cream" id="next-pilot">
+            <div class="container">
+                <article class="page-card">
+                    <h2>The first pilot</h2>
+                    <p>Our first pilot is in preparation in Zimbabwe. We will name the site once approvals are in place. Before it starts, we will complete the data protection impact assessment, the DPO appointment, DHIS2 and FHIR R4 mapping, and independent security testing.</p>
+                    <p>We have early conversations in Kenya, Nigeria and South Africa. None of these is a deployment yet.</p>
+                    <p>What we will measure, and the targets we have set. Each row is a target, not a result.</p>
+                    <div class="spec-table-wrap" tabindex="0" role="region" aria-label="Year one targets, table">
+                        <table class="spec-table">
+                            <caption class="sr-only">Year one design targets for the first pilot</caption>
+                            <tbody>
+                                <tr><th scope="row">Network</th><td><span class="spec-tag">Target</span>Works on a 2G connection</td></tr>
+                                <tr><th scope="row">Minimum sync speed</th><td><span class="spec-tag">Target</span>50 kbps</td></tr>
+                                <tr><th scope="row">Sync replay success</th><td><span class="spec-tag">Target</span><!-- fact:sync_target -->95%<!-- /fact --> of changes queued offline sync successfully once the connection returns</td></tr>
+                                <tr><th scope="row">Deployment uptime</th><td><span class="spec-tag">Target</span>99%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="spec-note">None of these figures has been measured in the field yet. We will publish pilot results only after independent review, set against a baseline taken before the Platform went live. That applies whether they're good news or not.</p>
                     <p><a href="/appointments.html" class="btn btn-primary" data-demo-trigger>Book a demo →</a></p>
                     <p><a href="#updates-signup" class="btn btn-secondary">Get notified when pilot results publish →</a></p>
                 </article>
             </div>
         </section>
+
+        <section class="section-spacer animate-on-scroll ds-section--white" id="questions" aria-labelledby="questions-title">
+            <div class="container">
+                <article class="page-card">
+                    <h2 id="questions-title">Questions people ask about SelNexa Health</h2>
+                    <h3>What is SelNexa Health?</h3>
+                    <p>SelNexa Health (Private) Limited is a Harare based software company that builds offline first software for health institutions in low connectivity settings. Its flagship product is the SelNexa Health Platform.</p>
+                    <h3>What does the SelNexa Health Platform do?</h3>
+                    <p>It covers administration, procurement and health records for health institutions, and keeps core work running offline, syncing when the network returns.</p>
+                    <h3>Does SelNexa Health replace DHIS2, OpenMRS or Impilo?</h3>
+                    <p>No. The Platform is designed to sit alongside national systems and exchange data with them through FHIR R4.</p>
+                    <h3>Where is patient data stored?</h3>
+                    <p>In Zimbabwe: either on Zimbabwe hosted servers or inside the health institution on the local network kit.</p>
+                    <h3>Is the Platform deployed?</h3>
+                    <p>Not yet. The Platform is built and tested, and the first pilot is in preparation in Zimbabwe.</p>
+                    <h3>How is it priced?</h3>
+                    <p>Per facility, based on its size and the modules it uses, not per user. Quotes are scoped with each institution through <a href="mailto:sales@selnexahealth.com">sales@selnexahealth.com</a>.</p>
+                    <h3>What else does SelNexa Health offer?</h3>
+                    <p>A <a href="/services/data-protection">data protection compliance service</a> that helps health institutions, laboratories, pharmacy groups and medical aid societies meet the Cyber and Data Protection Act and SI 155 of 2024.</p>
+                </article>
+            </div>
+        </section>
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is SelNexa Health?", "acceptedAnswer": { "@type": "Answer", "text": "SelNexa Health (Private) Limited is a Harare based software company that builds offline first software for health institutions in low connectivity settings. Its flagship product is the SelNexa Health Platform." } },
+            { "@type": "Question", "name": "What does the SelNexa Health Platform do?", "acceptedAnswer": { "@type": "Answer", "text": "It covers administration, procurement and health records for health institutions, and keeps core work running offline, syncing when the network returns." } },
+            { "@type": "Question", "name": "Does SelNexa Health replace DHIS2, OpenMRS or Impilo?", "acceptedAnswer": { "@type": "Answer", "text": "No. The Platform is designed to sit alongside national systems and exchange data with them through FHIR R4." } },
+            { "@type": "Question", "name": "Where is patient data stored?", "acceptedAnswer": { "@type": "Answer", "text": "In Zimbabwe: either on Zimbabwe hosted servers or inside the health institution on the local network kit." } },
+            { "@type": "Question", "name": "Is the Platform deployed?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. The Platform is built and tested, and the first pilot is in preparation in Zimbabwe." } },
+            { "@type": "Question", "name": "How is it priced?", "acceptedAnswer": { "@type": "Answer", "text": "Per facility, based on its size and the modules it uses, not per user. Quotes are scoped with each institution through sales@selnexahealth.com." } },
+            { "@type": "Question", "name": "What else does SelNexa Health offer?", "acceptedAnswer": { "@type": "Answer", "text": "A data protection compliance service that helps health institutions, laboratories, pharmacy groups and medical aid societies meet the Cyber and Data Protection Act and SI 155 of 2024." } }
+          ]
+        }
+        </script>
 
         <!-- sx:trace-divider -->
         <div class="trace-divider" aria-hidden="true"><svg class="trace" viewBox="0 0 600 14" preserveAspectRatio="none" focusable="false"><line class="live" x1="0" y1="7" x2="210" y2="7"/><line class="lost" x1="220" y1="7" x2="380" y2="7"/><line class="dot" x1="215" y1="7" x2="215" y2="7"/><line class="live" x1="390" y1="7" x2="600" y2="7"/></svg></div>
@@ -247,7 +319,7 @@
               <li><a href="/terms.html">Terms of service</a></li>
             </ul>
             <div class="footer-compliance">
-              <p>Built to Zimbabwe's Cyber and Data Protection Act and SI 155 of 2024</p>
+              <p>Aligned to Zimbabwe's Cyber and Data Protection Act and SI 155 of 2024; data controller licence in progress</p>
               <p>Outside Zimbabwe, we review each deployment against that country's data protection law before go live</p>
               <p>ISO/IEC 27001 and SOC 2 control mapping in progress</p>
               <p>Patient data stays where care happens</p>

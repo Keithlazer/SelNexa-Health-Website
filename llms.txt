@@ -4,13 +4,15 @@
 
 ## Stage
 
+- Incorporated in Zimbabwe on 17 July 2026 (company number 127766A0272026). Work on SelNexa began in Harare in early 2024.
+- Built and tested: administration, health records and predictive procurement modules, run through controlled offline first testing. Telemedicine is in beta.
 - Pre-deployment: no health institution is live on the Platform yet.
 - First pilot in preparation. We will name the site once approvals are in place.
 - Figures for the Platform's indicators will be published once the first pilot has been independently evaluated.
 
 ## Products
 
-- SelNexa Health Platform: health service management for health institutions, with modules for administration, predictive procurement, health records, real-time analytics and a telemedicine beta. Records use FHIR R4. Designed to sit alongside national systems and exchange data with them through FHIR R4 (DHIS2, Impilo, ePMS, OpenMRS).
+- SelNexa Health Platform: health service management for health institutions, with modules for administration, predictive procurement, health records, real-time analytics and a telemedicine beta. Records are FHIR R4 aligned. Designed to sit alongside national systems and exchange data with them through FHIR R4 (DHIS2, Impilo, ePMS, OpenMRS).
 - On the hosted service, patient data stays in Zimbabwe. It can also stay in the building. The LAN kit runs the full system inside a health institution with no internet line.
 - SelNexa data protection service: gets health institutions licensed under SI 155 of 2024 with a certified data protection officer and working procedures. Readiness check, full compliance, and a retained data protection officer.
 - Pachena (proposed pilot): an independent lab that will test the AI chatbots young people use for sexual and reproductive health in their own languages, publish plain-language scorecards and run a complaints line. The first pilot is in Zimbabwe, in English, Shona and Ndebele, with later rounds open to other countries. No tool has been tested yet.
@@ -18,7 +20,7 @@
 ## Security
 
 - TLS in transit, AES-256 at rest, role-based access, tamper-evident audit trails and consent-aware access.
-- Built to Zimbabwe's Cyber and Data Protection Act and SI 155 of 2024. Breaches are reported to POTRAZ within 24 hours.
+- Aligned to Zimbabwe's Cyber and Data Protection Act and SI 155 of 2024; data controller licence in progress. The breach workflow reports to POTRAZ within 24 hours.
 - ISO/IEC 27001 and SOC 2: control mapping in progress. The company holds no security certification.
 
 ## Key pages
@@ -29,7 +31,7 @@
 - [Pachena](https://www.selnexahealth.com/pachena.html)
 - [SelNexa data protection service](https://www.selnexahealth.com/services/data-protection)
 - [Security and compliance](https://www.selnexahealth.com/security)
-- [Where the Platform stands](https://www.selnexahealth.com/case-studies.html)
+- [Impact: what is built and how the pilot will be measured](https://www.selnexahealth.com/case-studies.html)
 - [How we will measure impact (Results Matrix)](https://www.selnexahealth.com/impact.html)
 - [About and team](https://www.selnexahealth.com/about.html)
 - [Investors](https://www.selnexahealth.com/for-investors.html)
