@@ -1246,31 +1246,22 @@ main :where(.section-header p, .page-subtitle, .hero-subtitle, article p, .lette
   border-radius: var(--radius-pill);
 }
 
-.projection-bar--8 {
-  --pct: 8%;
-}
-
 .projection-bar--100 {
   --pct: 100%;
 }
 
 .alloc-bar--pilot {
-  --pct: 40%;
+  --pct: 53%;
   --color: #22c55e;
 }
 
-.alloc-bar--team {
-  --pct: 25%;
-  --color: #3b82f6;
-}
-
 .alloc-bar--compliance {
-  --pct: 20%;
+  --pct: 30%;
   --color: #f59e0b;
 }
 
 .alloc-bar--evaluation {
-  --pct: 15%;
+  --pct: 17%;
   --color: #8b5cf6;
 }
 
@@ -2778,16 +2769,6 @@ body {
 }
 /* Benefit lists: icon beside the text, two columns where there is room. */
 
-.feature {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--ds-4);
-}
-
-.feature .ds-icon {
-  margin-bottom: 0;
-}
-
 /* A heading with an icon tile beside it, between grids. */
 .ds-subhead {
   display: flex;
@@ -2932,9 +2913,6 @@ body {
   height: 20px;
 }
 /* Inside a heading or a row, an icon tile sits beside the text rather than above it. */
-.feature .ds-icon {
-  margin-bottom: var(--ds-3);
-}
 /* A row header or label with a small icon tile before it (tables, spec rows). */
 .ds-th {
   display: flex;
