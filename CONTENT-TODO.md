@@ -10,7 +10,7 @@ One line per item. Each needs information only Keith can give. The site shows no
 - [ ] Advisors: names, roles and written consent for each, to restore the Advisory Network section on the About page.
 - [ ] Team photographs: the About page now serves the six cut-out portraits as small WebP files made from the old 0.6 to 1.4 MB SVG wrappers. Confirm each person is happy for their photo to be published, and send the original photos if you want sharper versions.
 - [ ] Old logo file: `SelNexa Health Logo Full 2.JPG` was a different, older logo (red heart, serif type) with a ® mark. It has been removed from the repository (recoverable from git history). Confirm whether the trade mark is registered before using ® anywhere, and send a full logo (mark plus name) in the current design for the press kit.
-- [x] Pitch deck page 11 (government emblem): the deck is no longer on the site (12 November 2026); investors now request it by email. Check the emblem question before sending the deck to anyone.
+- [x] Pitch deck: back on the site as a download on the investor page (`assets/selnexa-health-pitch-deck.pdf`, Sequoia structure, December 2026), at Keith's request on 12 December 2026. Slide 11 still shows the Ministry of Health emblem among sponsors and collaborators; Keith chose to publish with it. Confirm the Ministry is content to be shown there.
 - [ ] Git history: decide whether to rewrite history to remove the two facility names from past commits (needs a force push; the repository is public).
 
 ## Messaging decisions
@@ -32,9 +32,9 @@ One line per item. Each needs information only Keith can give. The site shows no
 - [ ] Investor page: confirm "AI procurement engine tuned to African disease burden and seasonality".
 - [ ] Platform page: the "Africa CDC 5Cs" section lists four Cs. Confirm the framework's name and the fifth.
 - [ ] Pricing page: confirm "outcome-linked discounts for public-sector facilities", "local currency billing in Kenya (KES)" and "we price on outcomes". The "quote within 48 hours" promise was dropped when the quote links moved to the demo form; add a response time back only if you can keep it.
-- [ ] Use of funds: the investor page says 40/25/20/15; the pitch deck says USD 80K / 45K / 25K (53/30/17). Which is current?
-- [ ] Pricing model: the deck mentions tiered plans "based on user limits"; the site says no seat licenses. Reconcile.
-- [ ] Financial model: the 2026 projection (3 live facilities, USD 52.3K) can no longer happen. Supply an updated model.
+- [x] Use of funds (12 December 2026): the raise is USD 130K, split 53% product hardening, 30% compliance and pilot operations, 17% evaluation and working capital, on both the investor page and the deck.
+- [ ] Pricing model: the December 2026 deck describes a free Starter plan, monthly plans per module "based on users and features", usage fees per claim, payment or SMS, and district licences. The Pricing page has no free plan and the investor FAQ says no per-seat licences. Reconcile.
+- [ ] Financial model: the 2026 projection (3 live facilities, USD 52.3K) was removed from the investor page on 12 December 2026. The 2030 figures (USD 654.8K from 60 facilities, break-even 2030, 3.6x MOIC, 37% IRR) still come from the May 2026 model, which was built on a USD 150K raise. Supply an updated model for USD 130K.
 - [ ] Market data: the "2-3x growth by 2028 (Gartner, 2024)" claim was removed because I could not find it. Supply the source if it exists.
 - [ ] Whitepapers on `resources/whitepapers.html` dated January to March 2024: confirm they exist and can be sent on request, or remove them.
 - [ ] Implementation guides on `resources/guides.html` ("available by request", "pilot-ready draft"): confirm they exist.

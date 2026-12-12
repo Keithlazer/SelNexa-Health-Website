@@ -1450,22 +1450,17 @@ html[data-theme="dark"] .spec-tag--projection {
 }
 
 .alloc-bar--pilot {
-  --pct: 40%;
+  --pct: 53%;
   --color: #22c55e;
 }
 
-.alloc-bar--team {
-  --pct: 25%;
-  --color: #3b82f6;
-}
-
 .alloc-bar--compliance {
-  --pct: 20%;
+  --pct: 30%;
   --color: #f59e0b;
 }
 
 .alloc-bar--evaluation {
-  --pct: 15%;
+  --pct: 17%;
   --color: #8b5cf6;
 }
 
