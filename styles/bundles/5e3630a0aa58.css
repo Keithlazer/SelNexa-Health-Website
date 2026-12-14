@@ -556,6 +556,17 @@ section {
   color: var(--color-primary-dark);
 }
 
+.blog-article .article-body .article-tldr {
+  margin: 0 0 28px;
+  padding: 16px 20px;
+  border-left: 4px solid var(--ds-gold);
+  background: var(--ds-cream);
+  border-radius: 0 12px 12px 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--color-primary-dark);
+}
+
 .blog-article .article-body a:not(.btn) {
   color: var(--color-primary-teal-text);
 }
