@@ -32,7 +32,7 @@
     
 
     <!-- sx:styles /styles/main.css /styles/site-uniform.css -->
-    <link rel="stylesheet" href="/styles/bundles/6ba6f31436aa.css">
+    <link rel="stylesheet" href="/styles/bundles/58ea27c7a197.css">
     <!-- /sx:styles -->
     <!-- sx:head -->
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
@@ -112,6 +112,7 @@
                     <a href="/assets/selnexa-health-pitch-deck.pdf" class="btn btn-primary hero-animate" data-track="pitch_deck_download" download>Download the pitch deck (PDF)</a>
                     <a href="/contact.html?topic=investment#contact-form" class="btn btn-secondary hero-animate">Schedule an investor call</a>
                 </div>
+                <p class="hero-demo-link hero-animate"><a href="#live-demo">Try the live demo</a> or <a href="#product-evidence">watch the overview</a>.</p>
             </div>
         </section>
 
@@ -358,23 +359,50 @@
             <div class="container">
                 <p class="section-label">PRODUCT EVIDENCE</p>
                 <h2>The Platform, demonstrated</h2>
-                <p>Both walkthroughs use demo data. The provider demo shows secure sign-in with multi-factor authentication, the day's dashboard, the patient queue and the health record. The patient demo shows sign-in, booking a visit, referrals, vitals and the patient's own record.</p>
+                <p>Four short videos, each filmed on the Platform with synthetic data and opening and closing with the same glass logo the demo sign-in uses. The overview shows a patient registered with the network off, an allergy check stopping a prescription, billing, stock and the built-in help. The other three follow one kind of user each: patients, health workers and administrators. The captions carry the words; the music is original and made for these videos.</p>
                 <div class="video-tabs">
-                    <div class="video-tab-controls" role="tablist" aria-label="Product demo tabs">
-                        <button type="button" class="tab-btn active" data-tab="provider" role="tab" id="tab-btn-provider" aria-selected="true" aria-controls="tab-provider">Provider Walkthrough</button>
-                        <button type="button" class="tab-btn" data-tab="patient" role="tab" id="tab-btn-patient" aria-selected="false" aria-controls="tab-patient" tabindex="-1">Patient Experience</button>
+                    <div class="video-tab-controls" role="tablist" aria-label="Product demo videos">
+                        <button type="button" class="tab-btn active" data-tab="overview" role="tab" id="tab-btn-overview" aria-selected="true" aria-controls="tab-overview">Overview</button>
+                        <button type="button" class="tab-btn" data-tab="patients" role="tab" id="tab-btn-patients" aria-selected="false" aria-controls="tab-patients" tabindex="-1">For patients</button>
+                        <button type="button" class="tab-btn" data-tab="health-workers" role="tab" id="tab-btn-health-workers" aria-selected="false" aria-controls="tab-health-workers" tabindex="-1">For health workers</button>
+                        <button type="button" class="tab-btn" data-tab="administrators" role="tab" id="tab-btn-administrators" aria-selected="false" aria-controls="tab-administrators" tabindex="-1">For administrators</button>
                     </div>
-                    <div class="video-tab-content" id="tab-provider" role="tabpanel" aria-labelledby="tab-btn-provider">
-                        <video controls playsinline preload="none" width="1280" height="720" poster="/assets/video/provider-demo-poster.webp" aria-label="Provider platform walkthrough">
-                            <source src="/assets/video/provider-demo.mp4" type="video/mp4">
+                    <div class="video-tab-content" id="tab-overview" role="tabpanel" aria-labelledby="tab-btn-overview">
+                        <video controls playsinline preload="none" width="1920" height="1080" poster="/assets/video/platform-overview-poster.webp" aria-label="SelNexa Health Platform overview, 68 seconds, captions on screen, music only">
+                            <source src="/assets/video/platform-overview.mp4" type="video/mp4">
                         </video>
-                        <p><a class="standalone-link" href="/resources.html#provider-demo-transcript">Read provider demo transcript summary</a></p>
+                        <p><a class="standalone-link" href="/resources.html#video-overview">What this video shows, in words</a></p>
                     </div>
-                    <div class="video-tab-content hidden" id="tab-patient" role="tabpanel" aria-labelledby="tab-btn-patient" hidden>
-                        <video controls playsinline preload="none" width="1280" height="720" poster="/assets/video/patient-demo-poster.webp" aria-label="Patient experience walkthrough">
-                            <source src="/assets/video/patient-demo.mp4" type="video/mp4">
+                    <div class="video-tab-content hidden" id="tab-patients" role="tabpanel" aria-labelledby="tab-btn-patients" hidden>
+                        <video controls playsinline preload="none" width="1920" height="1080" poster="/assets/video/for-patients-poster.webp" aria-label="SelNexa Health Platform for patients, 52 seconds, captions on screen, music only">
+                            <source src="/assets/video/for-patients.mp4" type="video/mp4">
                         </video>
-                        <p><a class="standalone-link" href="/resources.html#patient-demo-transcript">Read patient demo transcript summary</a></p>
+                        <p><a class="standalone-link" href="/resources.html#video-patients">What this video shows, in words</a></p>
+                    </div>
+                    <div class="video-tab-content hidden" id="tab-health-workers" role="tabpanel" aria-labelledby="tab-btn-health-workers" hidden>
+                        <video controls playsinline preload="none" width="1920" height="1080" poster="/assets/video/for-health-workers-poster.webp" aria-label="SelNexa Health Platform for health workers, 53 seconds, captions on screen, music only">
+                            <source src="/assets/video/for-health-workers.mp4" type="video/mp4">
+                        </video>
+                        <p><a class="standalone-link" href="/resources.html#video-health-workers">What this video shows, in words</a></p>
+                    </div>
+                    <div class="video-tab-content hidden" id="tab-administrators" role="tabpanel" aria-labelledby="tab-btn-administrators" hidden>
+                        <video controls playsinline preload="none" width="1920" height="1080" poster="/assets/video/for-administrators-poster.webp" aria-label="SelNexa Health Platform for administrators, 48 seconds, captions on screen, music only">
+                            <source src="/assets/video/for-administrators.mp4" type="video/mp4">
+                        </video>
+                        <p><a class="standalone-link" href="/resources.html#video-administrators">What this video shows, in words</a></p>
+                    </div>
+                </div>
+                <div class="live-demo-panel" id="live-demo">
+                    <h3>Try the live demo</h3>
+                    <p>Use the Platform yourself as a patient, a care team member or health institution staff. Choose a role on the sign-in page and the demo accounts fill in for you.</p>
+                    <ul>
+                        <li>Synthetic data only. Never enter real patient information.</li>
+                        <li>It runs on free hosting. After 15 minutes with no visitors it sleeps, and the first visit can take about a minute to load.</li>
+                        <li>The demo resets to the same synthetic data whenever it restarts, so changes you make do not last.</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <a href="https://selnexa-demo.onrender.com" class="btn btn-primary" target="_blank" rel="noopener" data-track="live_demo_open">Open the live demo<span class="sr-only"> (opens in a new tab)</span></a>
+                        <a href="/appointments.html" class="btn btn-secondary">Book a guided demo</a>
                     </div>
                 </div>
             </div>

@@ -1787,8 +1787,50 @@ html[data-theme="dark"] .timeline-item {
 .investor-videos video {
   width: 100%;
   max-width: 960px;
+  height: auto;
   border-radius: var(--radius-md);
   display: block;
+}
+
+/* Investor page: the way into the public demo, with its limits stated plainly. */
+.live-demo-panel {
+  max-width: 960px;
+  margin-top: 2.5rem;
+  padding: 1.75rem 2rem;
+  border: 1px solid var(--uniform-border);
+  border-left: 6px solid var(--uniform-accent);
+  border-radius: var(--radius-md);
+  background: var(--uniform-bg);
+}
+
+.live-demo-panel h3 {
+  margin-top: 0;
+}
+
+.live-demo-panel ul {
+  margin: 0.75rem 0 1.25rem;
+  padding-left: 1.25rem;
+  color: var(--uniform-muted);
+}
+
+.live-demo-panel li + li {
+  margin-top: 0.35rem;
+}
+
+.live-demo-panel .cta-buttons {
+  justify-content: flex-start;
+  margin: 0;
+}
+
+.hero-demo-link {
+  margin-top: 1.25rem;
+}
+
+.hero-demo-link a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .social-links {
