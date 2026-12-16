@@ -2302,6 +2302,11 @@ main textarea,
   min-height: 44px;
 }
 
+main summary {
+  padding-block: 0.7rem;
+  cursor: pointer;
+}
+
 .skip-link {
   min-height: 44px;
   padding: 12px 16px;
@@ -4284,6 +4289,7 @@ body {
 /* Written per element: PurgeCSS drops a bare :focus-visible. */
 a:focus-visible,
 button:focus-visible,
+summary:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
@@ -4677,3 +4683,106 @@ video:focus {
 }
 
 /* Five short cards: three across, then two, rather than four and one. */
+
+/* ------------------------------------------------------------------------------------------------
+ * Pricing tiers. Three columns; the featured tier sits on navy. Figures use tabular numerals, the
+ * currency sits small beside them and "to" is set lighter, so a range reads as one price.
+ * Screen readers get the plain sentence from .sr-only; the styled figure is aria-hidden.
+ * ---------------------------------------------------------------------------------------------- */
+
+/* A single scoped quote, for products priced per health institution rather than from a list. */
+
+/* ------------------------------------------------------------------------------------------------
+ * Project cards. Each upcoming project keeps its own identity colours (December 2026 pipeline
+ * identities): --p-ink for the band, --p-accent for the monogram and rule. Set by modifier class,
+ * never inline, so the CSP stays strict.
+ * ---------------------------------------------------------------------------------------------- */
+.ds-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: var(--ds-5);
+  margin-top: var(--ds-6);
+}
+.ds-project {
+  --p-ink: var(--ds-navy);
+  --p-accent: var(--ds-gold);
+  --p-on-ink: #ffffff;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ds-white);
+  border: 1px solid var(--ds-border);
+  border-radius: 20px;
+  box-shadow: var(--ds-shadow);
+}
+.ds-project__band {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-4);
+  padding: var(--ds-5) var(--ds-5) var(--ds-4);
+  background: var(--p-ink);
+  color: var(--p-on-ink);
+  border-bottom: 4px solid var(--p-accent);
+}
+.ds-project__mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 14px;
+  background: var(--p-accent);
+  color: var(--p-ink);
+}
+.ds-project__mark svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
+.ds-project__name { margin: 0; font-size: 1.375rem; color: var(--p-on-ink); letter-spacing: -0.01em; }
+.ds-project__meaning { margin: 0.15rem 0 0; font-size: var(--ds-fs-small); color: rgba(255, 255, 255, 0.78); }
+.ds-project__body { display: flex; flex-direction: column; gap: var(--ds-3); padding: var(--ds-5); flex: 1; }
+.ds-project__body p { margin: 0; }
+.ds-project__what { font-weight: 600; color: var(--ds-navy); }
+.ds-project__foot { display: flex; flex-wrap: wrap; gap: var(--ds-2); margin-top: auto; padding-top: var(--ds-2); }
+.ds-project__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 999px;
+  border: 1px solid var(--ds-border);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ds-navy);
+  background: var(--ds-cream);
+}
+.ds-project__status::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--ds-gold); }
+.ds-project--mutengo { --p-ink: #121e33; --p-accent: #10a37f; }
+.ds-project--tandavara { --p-ink: #4b2a5a; --p-accent: #e9806e; }
+.ds-project--rwendo { --p-ink: #22282f; --p-accent: #e9c77b; }
+.ds-project--mhepo { --p-ink: #0e4d64; --p-accent: #f4a62a; }
+.ds-project--contrawise { --p-ink: #8a1c55; --p-accent: #fbe6ef; }
+
+/* "Built for any country": the deployment settings as a compact list on navy. */
+.ds-reach {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--ds-4);
+  margin: var(--ds-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ds-reach li {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: var(--ds-3);
+  align-items: start;
+  padding: var(--ds-4);
+  border-radius: var(--ds-radius);
+  background: var(--ds-white);
+  border: 1px solid var(--ds-border);
+}
+.ds-reach strong { display: block; color: var(--ds-navy); }
+.ds-reach span.ds-reach__text { font-size: var(--ds-fs-small); color: var(--ds-muted); }
+
+/* Project marks drawn from each project's own logo */
+.ds-project__mark--logo { flex-basis: 3.75rem; width: 3.75rem; height: 3.75rem; padding: 0.45rem; background: var(--ds-white); border-radius: 16px; box-shadow: 0 0 0 2px var(--p-accent); }
+.ds-project__mark--logo img { display: block; width: 100%; height: 100%; object-fit: contain; }

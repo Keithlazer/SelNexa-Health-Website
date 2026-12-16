@@ -2449,6 +2449,16 @@ body {
   fill: currentColor;
 }
 /* A smaller tile for table rows, spec rows and short lists. */
+.ds-icon--sm {
+  width: 36px;
+  height: 36px;
+  margin: 0;
+  border-radius: 10px;
+}
+.ds-icon--sm svg {
+  width: 20px;
+  height: 20px;
+}
 /* Inside a heading or a row, an icon tile sits beside the text rather than above it. */
 .feature .ds-icon,
 .benefit .ds-icon {
@@ -2727,3 +2737,93 @@ video:focus {
 }
 
 /* Five short cards: three across, then two, rather than four and one. */
+
+/* ------------------------------------------------------------------------------------------------
+ * Pricing tiers. Three columns; the featured tier sits on navy. Figures use tabular numerals, the
+ * currency sits small beside them and "to" is set lighter, so a range reads as one price.
+ * Screen readers get the plain sentence from .sr-only; the styled figure is aria-hidden.
+ * ---------------------------------------------------------------------------------------------- */
+.ds-price__label {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-2);
+  margin: 0;
+  font-size: var(--ds-fs-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ds-gold-text);
+}
+.ds-price__name {
+  margin: 0;
+  font-size: var(--ds-fs-h3);
+  color: var(--ds-heading);
+}
+.ds-price__list {
+  display: grid;
+  gap: var(--ds-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--ds-fs-small);
+  color: var(--ds-text);
+}
+.ds-price__list li,
+.ds-price__list li span {
+  color: var(--ds-text);
+}
+.ds-price__list li {
+  display: grid;
+  grid-template-columns: 1.25rem 1fr;
+  gap: var(--ds-2);
+  align-items: start;
+}
+.ds-price__list svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.1rem;
+  fill: currentColor;
+  color: var(--ds-gold-text);
+}
+.ds-price__cta {
+  margin-top: auto;
+  padding-top: var(--ds-2);
+}
+.ds-price__cta .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* A single scoped quote, for products priced per health institution rather than from a list. */
+.ds-quote-price {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--ds-6);
+  align-items: center;
+  margin-top: var(--ds-6);
+  padding: var(--ds-6);
+  border-radius: 20px;
+  background: linear-gradient(160deg, #0d2c74 0%, var(--ds-navy) 45%, var(--ds-navy-deep) 100%);
+  color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 18px 40px rgba(7, 26, 71, 0.24);
+}
+.ds-quote-price h3 { margin: var(--ds-2) 0; color: #ffffff; font-size: var(--ds-fs-h3); }
+.ds-quote-price .ds-price__label { color: var(--ds-gold); }
+.ds-quote-price .ds-price__list,
+.ds-quote-price .ds-price__list li,
+.ds-quote-price .ds-price__list li span { color: rgba(255, 255, 255, 0.9); }
+.ds-quote-price .ds-price__list svg { color: var(--ds-gold); }
+.ds-quote-price p { margin: 0; color: rgba(255, 255, 255, 0.88); }
+@media (max-width: 760px) { .ds-quote-price { grid-template-columns: 1fr; } }
+
+/* ------------------------------------------------------------------------------------------------
+ * Project cards. Each upcoming project keeps its own identity colours (December 2026 pipeline
+ * identities): --p-ink for the band, --p-accent for the monogram and rule. Set by modifier class,
+ * never inline, so the CSP stays strict.
+ * ---------------------------------------------------------------------------------------------- */
+
+/* "Built for any country": the deployment settings as a compact list on navy. */
+.ds-quote-price .ds-price__name { color: #ffffff; font-size: var(--ds-fs-h2); margin: var(--ds-2) 0 var(--ds-3); }
+.ds-quote-price .ds-price__cta .btn { width: auto; }
+
+/* Project marks drawn from each project's own logo */

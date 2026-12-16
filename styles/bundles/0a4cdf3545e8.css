@@ -784,24 +784,6 @@ section {
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 }
 
-.page-grid.projects-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.page-grid.projects-grid .page-card h3 {
-    font-size: clamp(1.35rem, 1.8vw, 1.9rem);
-    line-height: 1.08;
-    text-wrap: balance;
-    overflow-wrap: break-word;
-    word-break: break-word;
-}
-
-@media (max-width: 767px) {
-    .page-grid.projects-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
 .page-card,
 .resource-card {
     background: #ffffff;
@@ -1654,8 +1636,7 @@ footer a:hover,
   word-break: normal;
 }
 
-.sdg-inline-set,
-.sdg-mini-row {
+.sdg-inline-set {
   display: flex;
   flex-wrap: wrap;
   gap: 0.65rem;
@@ -3928,9 +3909,6 @@ body {
   display: none;
 }
 /* Benefit lists: icon beside the text, two columns where there is room. */
-.page-grid.projects-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
-}
 
 /* A heading with an icon tile beside it, between grids. */
 .ds-subhead {
@@ -4129,27 +4107,6 @@ body {
   gap: var(--ds-3);
 }
 /* A short list where each item has a small icon tile. */
-.ds-icon-list {
-  display: grid;
-  gap: var(--ds-3) var(--ds-5);
-  margin: var(--ds-4) 0 0;
-  padding: 0;
-  list-style: none;
-}
-.ds-icon-list li {
-  display: flex;
-  align-items: center;
-  gap: var(--ds-3);
-  margin: 0;
-  color: var(--ds-text);
-  font-weight: 600;
-}
-@media (min-width: 720px) {
-  .ds-icon-list--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (min-width: 1024px) {
-  .ds-icon-list--grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 .page-grid + .minor-heading {
   margin-top: var(--ds-7);
 }
@@ -4928,3 +4885,276 @@ video:focus {
 .page-grid.page-grid--compact {
   grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
 }
+
+/* ------------------------------------------------------------------------------------------------
+ * Pricing tiers. Three columns; the featured tier sits on navy. Figures use tabular numerals, the
+ * currency sits small beside them and "to" is set lighter, so a range reads as one price.
+ * Screen readers get the plain sentence from .sr-only; the styled figure is aria-hidden.
+ * ---------------------------------------------------------------------------------------------- */
+.ds-pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: var(--ds-5);
+  align-items: stretch;
+  margin-top: var(--ds-6);
+}
+.ds-price {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-4);
+  padding: var(--ds-6) var(--ds-6) var(--ds-5);
+  background: var(--ds-white);
+  border: 1px solid var(--ds-border);
+  border-radius: 20px;
+  box-shadow: var(--ds-shadow);
+  --ds-heading: var(--ds-navy);
+  --ds-text: var(--ds-ink);
+  --ds-text-muted: var(--ds-muted);
+}
+.ds-price::before {
+  content: "";
+  position: absolute;
+  inset: 0 var(--ds-6) auto;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, var(--ds-gold), rgba(232, 160, 32, 0));
+}
+.ds-price__label {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-2);
+  margin: 0;
+  font-size: var(--ds-fs-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ds-gold-text);
+}
+.ds-price__name {
+  margin: 0;
+  font-size: var(--ds-fs-h3);
+  color: var(--ds-heading);
+}
+.ds-price__figure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.4rem;
+  row-gap: 0.1rem;
+  margin: 0;
+  padding: var(--ds-4) 0;
+  border-top: 1px solid var(--ds-border);
+  border-bottom: 1px solid var(--ds-border);
+  color: var(--ds-heading);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.ds-price__currency {
+  align-self: flex-start;
+  margin-top: 0.45rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ds-text-muted);
+}
+.ds-price__amount {
+  font-size: clamp(2.25rem, 1.9rem + 1.3vw, 2.875rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.ds-price__to {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--ds-text-muted);
+}
+.ds-price__period {
+  flex-basis: 100%;
+  font-size: var(--ds-fs-small);
+  font-weight: 600;
+  color: var(--ds-text-muted);
+}
+.ds-price__summary {
+  margin: 0;
+  color: var(--ds-text);
+}
+.ds-price__list {
+  display: grid;
+  gap: var(--ds-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--ds-fs-small);
+  color: var(--ds-text);
+}
+.ds-price__list li,
+.ds-price__list li span {
+  color: var(--ds-text);
+}
+.ds-price__list li {
+  display: grid;
+  grid-template-columns: 1.25rem 1fr;
+  gap: var(--ds-2);
+  align-items: start;
+}
+.ds-price__list svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.1rem;
+  fill: currentColor;
+  color: var(--ds-gold-text);
+}
+.ds-price__cta {
+  margin-top: auto;
+  padding-top: var(--ds-2);
+}
+.ds-price__cta .btn {
+  width: 100%;
+  justify-content: center;
+}
+.ds-price--featured {
+  background: linear-gradient(160deg, #0d2c74 0%, var(--ds-navy) 45%, var(--ds-navy-deep) 100%);
+  border-color: rgba(232, 160, 32, 0.55);
+  box-shadow: 0 2px 4px rgba(7, 26, 71, 0.12), 0 18px 40px rgba(7, 26, 71, 0.28);
+  --ds-heading: #ffffff;
+  --ds-text: rgba(255, 255, 255, 0.9);
+  --ds-text-muted: rgba(255, 255, 255, 0.74);
+  --ds-border: rgba(255, 255, 255, 0.16);
+}
+.ds-price--featured::before {
+  inset: 0 0 auto;
+  height: 4px;
+  border-radius: 20px 20px 0 0;
+  background: var(--ds-gold);
+}
+.ds-price--featured .ds-price__label,
+.ds-price--featured .ds-price__list svg {
+  color: var(--ds-gold);
+}
+.ds-price__flag {
+  align-self: flex-start;
+  margin-bottom: calc(var(--ds-2) * -1);
+  padding: 0.25rem 0.625rem;
+  border-radius: 999px;
+  background: var(--ds-gold);
+  color: var(--ds-navy-deep);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.ds-pricing__foot {
+  margin: var(--ds-5) 0 0;
+  font-size: var(--ds-fs-small);
+  color: var(--ds-muted);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ds-price { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .ds-price:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(10, 36, 99, 0.06), 0 16px 34px rgba(10, 36, 99, 0.14); }
+  .ds-price--featured:hover { box-shadow: 0 2px 4px rgba(7, 26, 71, 0.14), 0 24px 48px rgba(7, 26, 71, 0.34); }
+}
+
+/* A single scoped quote, for products priced per health institution rather than from a list. */
+.ds-quote-price {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--ds-6);
+  align-items: center;
+  margin-top: var(--ds-6);
+  padding: var(--ds-6);
+  border-radius: 20px;
+  background: linear-gradient(160deg, #0d2c74 0%, var(--ds-navy) 45%, var(--ds-navy-deep) 100%);
+  color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 18px 40px rgba(7, 26, 71, 0.24);
+}
+.ds-quote-price h3 { margin: var(--ds-2) 0; color: #ffffff; font-size: var(--ds-fs-h3); }
+.ds-quote-price .ds-price__label { color: var(--ds-gold); }
+.ds-quote-price .ds-price__list,
+.ds-quote-price .ds-price__list li,
+.ds-quote-price .ds-price__list li span { color: rgba(255, 255, 255, 0.9); }
+.ds-quote-price .ds-price__list svg { color: var(--ds-gold); }
+.ds-quote-price p { margin: 0; color: rgba(255, 255, 255, 0.88); }
+@media (max-width: 760px) { .ds-quote-price { grid-template-columns: 1fr; } }
+
+/* ------------------------------------------------------------------------------------------------
+ * Project cards. Each upcoming project keeps its own identity colours (December 2026 pipeline
+ * identities): --p-ink for the band, --p-accent for the monogram and rule. Set by modifier class,
+ * never inline, so the CSP stays strict.
+ * ---------------------------------------------------------------------------------------------- */
+.ds-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: var(--ds-5);
+  margin-top: var(--ds-6);
+}
+.ds-project {
+  --p-ink: var(--ds-navy);
+  --p-accent: var(--ds-gold);
+  --p-on-ink: #ffffff;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ds-white);
+  border: 1px solid var(--ds-border);
+  border-radius: 20px;
+  box-shadow: var(--ds-shadow);
+}
+.ds-project__band {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-4);
+  padding: var(--ds-5) var(--ds-5) var(--ds-4);
+  background: var(--p-ink);
+  color: var(--p-on-ink);
+  border-bottom: 4px solid var(--p-accent);
+}
+.ds-project__mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 14px;
+  background: var(--p-accent);
+  color: var(--p-ink);
+}
+.ds-project__mark svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
+.ds-project__name { margin: 0; font-size: 1.375rem; color: var(--p-on-ink); letter-spacing: -0.01em; }
+.ds-project__meaning { margin: 0.15rem 0 0; font-size: var(--ds-fs-small); color: rgba(255, 255, 255, 0.78); }
+.ds-project__body { display: flex; flex-direction: column; gap: var(--ds-3); padding: var(--ds-5); flex: 1; }
+.ds-project__body p { margin: 0; }
+.ds-project__what { font-weight: 600; color: var(--ds-navy); }
+.ds-project__for { font-size: var(--ds-fs-small); color: var(--ds-muted); }
+.ds-project__foot { display: flex; flex-wrap: wrap; gap: var(--ds-2); margin-top: auto; padding-top: var(--ds-2); }
+.ds-project__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 999px;
+  border: 1px solid var(--ds-border);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ds-navy);
+  background: var(--ds-cream);
+}
+.ds-project__status::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--ds-gold); }
+.ds-project__status--live::before { background: var(--ds-success); }
+.ds-project--platform { --p-ink: #0a2463; --p-accent: #e8a020; }
+.ds-project--dataprotection { --p-ink: #004c4c; --p-accent: #e8a020; }
+.ds-project--pachena { --p-ink: #2b1a2a; --p-accent: #e8a020; }
+.ds-project--mutengo { --p-ink: #121e33; --p-accent: #10a37f; }
+.ds-project--tandavara { --p-ink: #4b2a5a; --p-accent: #e9806e; }
+.ds-project--rwendo { --p-ink: #22282f; --p-accent: #e9c77b; }
+.ds-project--mhepo { --p-ink: #0e4d64; --p-accent: #f4a62a; }
+.ds-project--contrawise { --p-ink: #8a1c55; --p-accent: #fbe6ef; }
+
+/* "Built for any country": the deployment settings as a compact list on navy. */
+.ds-quote-price .ds-price__name { color: #ffffff; font-size: var(--ds-fs-h2); margin: var(--ds-2) 0 var(--ds-3); }
+.ds-quote-price .ds-price__cta .btn { width: auto; }
+
+/* Project marks drawn from each project's own logo */
+.ds-project__mark--logo { flex-basis: 3.75rem; width: 3.75rem; height: 3.75rem; padding: 0.45rem; background: var(--ds-white); border-radius: 16px; box-shadow: 0 0 0 2px var(--p-accent); }
+.ds-project__mark--logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.ds-project__sub { display: flex; align-items: center; gap: var(--ds-3); padding: var(--ds-3); border-radius: 12px; background: var(--ds-cream); font-size: var(--ds-fs-small); }
+.ds-project__sub img { flex: 0 0 2.5rem; width: 2.5rem; height: 2.5rem; }

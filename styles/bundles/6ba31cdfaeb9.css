@@ -3289,3 +3289,21 @@ video:focus {
 }
 
 /* Five short cards: three across, then two, rather than four and one. */
+
+/* ------------------------------------------------------------------------------------------------
+ * Pricing tiers. Three columns; the featured tier sits on navy. Figures use tabular numerals, the
+ * currency sits small beside them and "to" is set lighter, so a range reads as one price.
+ * Screen readers get the plain sentence from .sr-only; the styled figure is aria-hidden.
+ * ---------------------------------------------------------------------------------------------- */
+
+/* A single scoped quote, for products priced per health institution rather than from a list. */
+
+/* ------------------------------------------------------------------------------------------------
+ * Project cards. Each upcoming project keeps its own identity colours (December 2026 pipeline
+ * identities): --p-ink for the band, --p-accent for the monogram and rule. Set by modifier class,
+ * never inline, so the CSP stays strict.
+ * ---------------------------------------------------------------------------------------------- */
+
+/* "Built for any country": the deployment settings as a compact list on navy. */
+
+/* Project marks drawn from each project's own logo */
