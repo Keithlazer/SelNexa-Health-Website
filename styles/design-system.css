@@ -1958,3 +1958,9 @@ video:focus {
 .ds-reach span.ds-reach__text { font-size: var(--ds-fs-small); color: var(--ds-muted); }
 .ds-quote-price .ds-price__name { color: #ffffff; font-size: var(--ds-fs-h2); margin: var(--ds-2) 0 var(--ds-3); }
 .ds-quote-price .ds-price__cta .btn { width: auto; }
+
+/* Project marks drawn from each project's own logo */
+.ds-project__mark--logo { flex-basis: 3.75rem; width: 3.75rem; height: 3.75rem; padding: 0.45rem; background: var(--ds-white); border-radius: 16px; box-shadow: 0 0 0 2px var(--p-accent); }
+.ds-project__mark--logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.ds-project__sub { display: flex; align-items: center; gap: var(--ds-3); padding: var(--ds-3); border-radius: 12px; background: var(--ds-cream); font-size: var(--ds-fs-small); }
+.ds-project__sub img { flex: 0 0 2.5rem; width: 2.5rem; height: 2.5rem; }
